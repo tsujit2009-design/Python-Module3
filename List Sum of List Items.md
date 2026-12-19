@@ -10,7 +10,7 @@ To write a Python program that calculates the **sum of all elements** in a list.
 
 ## 🧾 Program
 
-Add code here
+
 
 ## Output
 
