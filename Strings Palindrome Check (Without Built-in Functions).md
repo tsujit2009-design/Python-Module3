@@ -13,6 +13,25 @@ To write a Python program to check whether the string `"google"` is a **palindro
 
 ## 🧾 Program
 
+Source file: [Question-3.py](Question-3.py)
+
+```python
+s = "google"
+rev = s[::-1]
+
+print("String:", s)
+print("Reversed:", rev)
+
+if s == rev:
+    print(f'"{s}" is a palindrome')
+else:
+    print(f'"{s}" is not a palindrome')
+```
+
 ## Output
 
+![Question-3 Output](screenshots/Question-3.png)
+
 ## Result
+
+Thus, the Python program to check whether `"google"` is a palindrome using string slicing was executed and verified successfully.
